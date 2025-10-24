@@ -1,48 +1,35 @@
+# IRIS Homepage – Frontend Development
+### Task 3
 
-171/200
-copy-text196 words
-Project Summary
-
-
-This project is a contemporary, responsive single-page IRIS Web Dashboard developed with React, TypeScript, and Tailwind CSS.
-It improves on the IRIS student dashboard with better design, layout improvements, and personalized widgets that allow students to quickly find academic and hostel particulars in an organized format.
-The intention for this project was to develop a design that is simple, intuitive, and works well on all devices.
+This repository contains my front-end implementation of a redesigned IRIS Web Dashboard.  
+The development is based on my own Task 2 Figma design.  
 
 
-Tech Stack
 
 
-React + TypeScript (Vite)
+## Design Rationale
+
+The redesigned dashboard transforms a static site into a fully responsive, interactive hub where students can personalize widgets and layouts. This approach solves key problems: static, one-size-fits-all interfaces, poor mobile experience. With customizable and modern accessibility, students get a dashboard that’s engaging, intuitive, and tailored to their needs.
 
 
-Tailwind CSS for styling and layout
+
+##Features Implemented
+
+- Quick-action widgets (Timetable, Grades, Courses, Announcements, Fees)
+- Customizable for students
+- Most searched links on one click
+- Assignments deadline dashboard
+- Modular component structure for scalability
+- Mock data used for dynamic content loading
+- Fully responsive layout (mobile → tablet → desktop)
 
 
-PostCSS and Autoprefixer
 
+## Tech Stack
 
-ESLint for code quality
+ 
 
+ **React + TypeScript**
+ **Vite** 
+ **Tailwind CSS** 
 
-Deployment: Netlify
-
-
-Design Perspective
-
-
-The design of the dashboard maintains clarity, hierarchy, and usability.
-The important information for students, such as announcements, grades, and deadlines, should be visually prioritized.
-The collapsible sidebar allows easy navigation to modules: Academics, Hostel, Fees etc.
-The design and space used, colours and typography are evenly and consistently used.
-The layout is grid-based and fully responsive, adapting automatically to different screen sizes.
-
-
-Features Delivered
-Responsive single-page layout
-Use of effective modular React component structure
-Utilising collapsible sidebar navigation
-Dashboard widgets for announcements, grades, and upcoming events
-File structure is organized and has moving space
-
-
-Mobile-friendly, grid layout with consistency.
